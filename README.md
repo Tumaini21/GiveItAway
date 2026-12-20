@@ -4,7 +4,7 @@ A peer-to-peer donation platform for sharing useful items with people nearby.
 
 ## Stack
 
-React + TypeScript + Vite · Node.js + Express · MongoDB · Socket.IO · Multer · Cloudinary
+React + TypeScript + Vite · Node.js + Express · MongoDB · Multer · Cloudinary
 
 ## Run locally
 
